@@ -1,0 +1,142 @@
+complaint_type,resolved_requests,avg_resolution_hours,median_resolution_hours,p90_resolution_hours
+Noise - Helicopter,11120,7320.66,7889.18,9100.11
+Taxi Complaint,7359,3524.18,3174.04,6721.46
+Green Taxi Complaint,301,3183.9,3028.06,6440.0
+Root/Sewer/Sidewalk Condition,7577,2835.76,2211.39,6408.04
+For Hire Vehicle Complaint,15793,2835.05,2183.77,6137.97
+Building/Use,19759,3082.31,2165.26,7252.86
+Tattooing,214,1434.54,1440.32,1451.86
+Mobile Food Vendor,4894,1427.63,1440.3,1448.94
+Food Establishment,12934,1358.21,1440.25,1447.4
+Non-Residential Heat,1172,1379.4,1440.2,1440.47
+Poison Ivy,137,1266.9,1440.12,1440.45
+Smoking or Vaping,6272,1210.62,1440.11,1445.45
+School Maintenance,1737,2851.61,1317.2,9312.9
+Cannabis Retailer,1111,973.6,1009.21,1142.64
+Plumbing,3027,1443.16,970.76,3509.19
+Special Projects Inspection Team (SPIT),3800,2060.19,733.08,6611.53
+Dead/Dying Tree,8746,1811.34,642.24,5803.8
+Special Operations,125,591.74,521.61,782.67
+Taxi Compliment,101,937.75,454.86,2850.87
+Indoor Sewage,467,489.53,415.52,904.12
+ELEVATOR,1635,775.23,361.58,2053.21
+Bike Rack,623,570.45,361.16,1363.63
+LinkNYC,204,413.0,355.19,668.02
+OUTSIDE BUILDING,909,793.95,352.51,2239.17
+APPLIANCE,22406,747.81,341.34,2046.86
+Curb Condition,8070,538.16,338.73,1134.0
+Illegal Tree Damage,4973,1025.68,337.1,2954.56
+Overgrown Tree/Branches,13499,1022.04,336.67,2777.06
+GENERAL,32979,728.29,316.88,2078.4
+Elevator,21424,1155.58,316.28,3610.11
+Boilers,3970,531.46,297.92,1396.92
+Maintenance or Facility,23172,1750.04,289.99,7176.91
+DOOR/WINDOW,45256,666.33,287.3,1840.87
+Bridge Condition,239,1378.19,283.08,5064.63
+UNSANITARY CONDITION,117409,590.68,254.34,1541.03
+Investigations and Discipline (IAD),655,641.34,253.61,1718.5
+Graffiti,19003,460.18,251.47,930.39
+FLOORING/STAIRS,26513,582.54,241.1,1512.52
+WATER LEAK,38298,633.13,238.24,1770.1
+Street Light Condition,31503,694.02,221.7,1727.27
+Bench,122,499.2,196.81,1349.97
+PLUMBING,69295,549.98,192.07,1483.85
+Sidewalk Condition,25782,287.37,188.92,503.94
+PAINT/PLASTER,59102,477.31,171.87,1213.18
+SAFETY,12704,481.85,171.42,1228.87
+ELECTRIC,30494,535.9,169.74,1457.1
+Outdoor Dining,3942,273.63,163.99,680.25
+New Tree Request,780,692.62,163.88,2190.11
+Emergency Response Team (ERT),3181,259.47,159.04,562.16
+Wood Pile Remaining,819,1087.15,148.27,3818.14
+Beach/Pool/Sauna Complaint,216,257.59,144.92,595.92
+Drinking Water,321,223.15,144.75,535.47
+Uprooted Stump,131,1492.1,144.63,6438.4
+Street Sign - Dangling,3804,254.3,139.37,290.35
+General Construction/Plumbing,34436,1030.41,122.37,3417.31
+Damaged Tree,26462,867.82,118.93,2467.87
+Bus Stop Shelter Complaint,1212,176.31,118.43,408.22
+Street Sign - Missing,3338,797.69,115.22,3250.31
+Street Sign - Damaged,5228,560.92,114.25,1804.55
+Broken Parking Meter,3050,218.66,112.6,522.44
+Electrical,2081,185.71,106.49,394.41
+Consumer Complaint,18265,371.86,99.2,778.69
+Sanitation Worker or Vehicle Complaint,3100,146.43,98.04,304.56
+Highway Condition,3741,441.51,97.58,1072.17
+Ferry Complaint,171,159.25,93.6,432.38
+Lot Condition,480,770.41,93.26,3042.66
+Food Poisoning,2901,1224.87,76.87,3232.71
+Street Sweeping Complaint,7250,126.92,76.35,306.76
+Litter Basket Request,3963,114.23,73.48,258.72
+Abandoned Bike,2107,114.49,71.94,263.62
+Recycling Basket Complaint,119,107.31,71.17,265.92
+Illegal Dumping,38698,110.48,69.43,245.22
+Noise,55709,107.71,66.77,214.57
+Dumpster Complaint,1916,94.47,59.11,196.7
+Illegal Posting,5341,73.9,56.28,146.75
+Water Quality,1322,330.95,56.05,1053.48
+Missed Collection,42977,99.88,55.41,221.39
+Litter Basket Complaint,1351,95.62,52.14,210.59
+Snow or Ice,16697,63.13,51.78,119.97
+Dead Animal,10694,78.8,49.53,163.42
+Ferry Inquiry,371,58.8,46.49,123.26
+Air Quality,9796,63.66,42.77,142.32
+Lost Property,6477,46.21,40.03,96.19
+HEAT/HOT WATER,314414,42.32,39.36,76.01
+Obstruction,19480,68.33,29.49,147.0
+Street Condition,66841,69.13,26.0,140.0
+Lead,18388,62.02,25.83,88.87
+Residential Disposal Complaint,16378,41.07,25.81,89.11
+Day Care,1611,31.53,24.24,24.46
+E-Scooter,499,40.27,23.33,75.4
+Dirty Condition,59954,38.66,23.26,77.95
+Derelict Vehicles,43157,31.41,20.97,66.73
+Bus Stop Shelter Placement,261,67.36,18.95,140.6
+Water Conservation,3874,60.84,18.67,142.88
+Mold,395,23.96,15.04,51.37
+Indoor Air Quality,8583,23.7,13.99,59.39
+BEST/Site Safety,489,255.65,11.14,275.0
+Scaffold Safety,148,120.21,9.4,59.16
+Real Time Enforcement,5644,142.41,7.85,72.67
+Industrial Waste,819,31.2,5.37,109.62
+Homeless Person Assistance,31167,20.7,5.11,45.58
+Sewer,25066,65.49,4.93,99.87
+Asbestos,1492,85.7,4.88,173.43
+Water System,76145,94.21,3.53,193.63
+Hazardous Materials,2259,56.44,2.08,18.12
+Abandoned Vehicle,67902,4.95,2.06,10.66
+Traffic Signal Condition,47324,50.08,2.0,43.37
+Animal-Abuse,10529,3.93,1.79,8.59
+Encampment,47995,92.54,1.74,183.47
+Blocked Driveway,172721,3.53,1.72,7.78
+Bike/Roller/Skate,132,2.83,1.65,7.12
+Disorderly Youth,206,3.75,1.59,9.26
+Illegal Parking,577248,3.1,1.49,7.06
+Animal in a Park,5414,105.1,1.48,28.35
+Posting Advertisement,143,2.71,1.34,6.43
+Bike/Roller/Skate Chronic,1644,2.93,1.33,6.49
+Plant,170,1.86,1.27,3.03
+Noise - Residential,463171,3.29,1.2,8.06
+Drinking,4872,2.38,1.16,5.24
+Urinating in Public,1419,2.35,1.14,5.06
+Non-Emergency Police Matter,24710,2.68,1.06,5.78
+Violation of Park Rules,3974,22.94,1.04,4.02
+Noise - Vehicle,43219,2.0,0.95,4.54
+Noise - Street/Sidewalk,173033,1.79,0.89,4.02
+Noise - Commercial,63948,1.75,0.86,3.85
+Panhandling,12453,2.16,0.82,4.01
+Illegal Fireworks,11527,1.59,0.8,3.5
+Noise - Park,10081,1.72,0.78,3.77
+Drug Activity,27964,1.3,0.53,2.94
+Traffic,12759,1.5,0.53,3.59
+Commercial Disposal Complaint,1718,17.1,0.4,51.84
+Mosquitoes,334,0.33,0.33,0.54
+Noise - House of Worship,3065,0.9,0.32,2.13
+Vendor Enforcement,29116,0.42,0.3,0.51
+Construction Safety Enforcement,2111,0.11,0.0,0.0
+Standing Water,1125,1.66,0.0,0.0
+Rodent,31295,31.32,0.0,79.52
+Unsanitary Animal Pvt Property,2625,29.06,0.0,74.03
+Unsanitary Pigeon Condition,1756,24.04,0.0,72.75
+Illegal Animal Kept as Pet,368,4.55,0.0,0.0
+Unleashed Dog,1063,6.54,0.0,0.0

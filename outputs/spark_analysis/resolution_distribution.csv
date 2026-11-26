@@ -1,0 +1,6 @@
+resolution_bucket,total_requests
+01 - Under 1 day,2238995
+02 - 1 to 3 days,494702
+03 - 3 to 7 days,289815
+04 - 7 to 30 days,311254
+05 - Over 30 days,262216
